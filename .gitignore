@@ -1,0 +1,30 @@
+# Windows: cache, fichiers systèmes, raccourcis
+Desktop.ini
+Thumbs.db
+*.lnk
+
+# MacOS
+*.DS_Store
+
+# OS Ubuntu / Codium
+*~
+*.swp
+.directory
+
+# VSCode
+/.vscode/
+
+
+# R / RStudio
+*.Rhistory
+*.RData
+*.Rproj.user/
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.aux
+
+# Données brutes et résultats lourds
+data/
+res/
